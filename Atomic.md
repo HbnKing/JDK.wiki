@@ -5,13 +5,13 @@ AtomicInteger:
 AtomicInteger，一个提供原子操作的Integer的类。在Java语言中，++i和i++操作并不是线程安全的，在使用的时候，不可避免的会用到synchronized关键字。而AtomicInteger则通过一种线程安全的加减操作接口。
 
 我们先来看看AtomicInteger给我们提供了什么接口:
-
+```
 public final int get() //获取当前的值
 public final int getAndSet(int newValue)//获取当前的值，并设置新的值
 public final int getAndIncrement()//获取当前的值，并自增
 public final int getAndDecrement() //获取当前的值，并自减
 public final int getAndAdd(int delta) //获取当前的值，并加上预期的值
-
+```
 下面通过两个简单的例子来看一下 AtomicInteger 的优势在哪:
 
 普通线程同步:
