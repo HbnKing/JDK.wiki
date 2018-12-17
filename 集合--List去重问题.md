@@ -20,9 +20,7 @@ public class Test {
         set.addAll(list);
         newList.addAll(set);
         System.out.println(newList);
-
     }
-
 }
 ```
 输出结果为：
