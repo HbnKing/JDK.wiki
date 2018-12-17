@@ -10,7 +10,7 @@
   * [Collection的 两大接口](https://github.com/HbnKing/JDK/wiki/Collection)
   * [HashMap 实现原理1](https://github.com/HbnKing/JDK/wiki/%E9%9B%86%E5%90%88%E2%80%94%E2%80%94HashMap%E5%AE%9E%E7%8E%B0%E5%8E%9F%E7%90%861)
   * [HashMap 实现原理2](https://github.com/HbnKing/JDK/wiki/%E9%9B%86%E5%90%88%E2%80%94%E2%80%94HashMap%E5%8E%9F%E7%90%862)
-  * [HashMap 面试](hhttps://github.com/HbnKing/JDK/wiki/%E9%9B%86%E5%90%88%E2%80%94%E2%80%94HashMap%EF%BC%9F%E9%9D%A2%E8%AF%95%EF%BC%9F%E6%88%91%E6%98%AF%E8%B0%81%EF%BC%9F%E6%88%91%E5%9C%A8%E5%93%AA)
+  * [HashMap 面试](https://github.com/HbnKing/JDK/wiki/%E9%9B%86%E5%90%88%E2%80%94%E2%80%94HashMap%EF%BC%9F%E9%9D%A2%E8%AF%95%EF%BC%9F%E6%88%91%E6%98%AF%E8%B0%81%EF%BC%9F%E6%88%91%E5%9C%A8%E5%93%AA)  
   * [List 去重问题](https://github.com/HbnKing/JDK/wiki/%E9%9B%86%E5%90%88%E2%80%94%E2%80%94List%E5%8E%BB%E9%87%8D%E9%97%AE%E9%A2%98)
 
 
