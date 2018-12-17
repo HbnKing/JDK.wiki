@@ -5,10 +5,12 @@
     * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
 * [API Reference](http://onevcat.github.io/Kingfisher/)
 
-## Migration Guide
+## JAVA集合部分
 
-* [3.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
-* [2.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
+* [Collection的 两大接口](https://github.com/HbnKing/JDK/wiki/Collection)
+* [HashMap 实现原理1](https://github.com/HbnKing/JDK/wiki/%E9%9B%86%E5%90%88%E2%80%94%E2%80%94HashMap%E5%AE%9E%E7%8E%B0%E5%8E%9F%E7%90%861)
+
+* [HashMap 实现原理2](https://github.com/HbnKing/JDK/wiki/%E9%9B%86%E5%90%88%E2%80%94%E2%80%94HashMap%E5%8E%9F%E7%90%862)
 
 ## Communication
 
